@@ -1,0 +1,13 @@
+<Project>
+
+    <PropertyGroup>
+        <RepoRoot>$(MSBuildThisFileDirectory)</RepoRoot>
+        <BaseOutputPath>$(RepoRoot)Build\$(Configuration)\</BaseOutputPath>
+        <BaseIntermediateOutputPath>$(RepoRoot)Temp\$(MSBuildProjectName)\</BaseIntermediateOutputPath>
+        <OutputPath>$(BaseOutputPath)</OutputPath>
+        <PublishDir>$(RepoRoot)Build\Publish\</PublishDir>
+        <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+        <AppendRuntimeIdentifierToOutputPath>false</AppendRuntimeIdentifierToOutputPath>
+    </PropertyGroup>
+
+</Project>
